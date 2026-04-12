@@ -9,29 +9,29 @@ RTC-based Medicine Reminder System using LPC2148, LCD, Keypad and Interrupts
 ---
 
 ### 🔹 Menu Interface
-![Menu]( )
+![Menu]("imagesrtc-menu.png")
 *Menu-driven interface allowing user to edit RTC settings using keypad.*
 
 ---
 
 ### 🔹 RTC Edit Mode
-![Edit](images/rtc_edit.png)
-*User modifying RTC parameters such as hours, minutes, and seconds.*
+![Edit](rtc_time_menu.png)
+*User modifying RTC parameters such as time,date,day*
 
 ---
 
 ### 🔹 RTC Time_Edit Mode
-![Edit](images/rtc_edit.png)
+![Edit](rtc_time_format.png)
 *User modifying RTC parameters such as hours, minutes, and seconds.*
 
 ---
 
 ### 🔹 RTC Date_Edit Mode
-![Edit](images/rtc_edit.png)
-*User modifying RTC parameters such as hours, minutes, and seconds.*
+![Edit](rtc_date_format.png)
+*User modifying RTC parameters such as date,month,year.*
 
 ---
 
 ### 🔹 RTC Medicine Shedule_Edit Mode
-![Edit](images/rtc_edit.png)
-*User modifying RTC parameters such as hours, minutes, and seconds.*
+![Edit](medicine_shedule_menu.png)
+*User modifying RTC parameters such as hours, minutes*
