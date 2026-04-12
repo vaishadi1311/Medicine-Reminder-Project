@@ -3,7 +3,7 @@ RTC-based Medicine Reminder System using LPC2148, LCD, Keypad and Interrupts
 ## 📸 Project Output Screens
 
 ### 🔹 RTC Running Mode
-![RTC Running]("C:\Users\vaish\OneDrive\Desktop\mini_project\imagesrtc_running.png")
+![RTC Running]("imagesrtc_running.png")
 *Real-Time Clock continuously displaying current time and date on LCD.*
 
 ---
